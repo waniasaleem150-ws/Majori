@@ -1,0 +1,971 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Momo+Trust+Display&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style-type: none !important;
+    text-decoration: none !important;
+    border: none !important;
+    outline: none !important;
+
+}
+
+.nav1 {
+    height: 85px;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: #fff !important;
+}
+
+
+.logo {
+    width: 10%;
+    margin: 27px 0;
+    height: 32px;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+}
+
+.logo img {
+    width: 100%;
+}
+
+.nav2 li a {
+    font-size: 14px;
+    font-family: 'Jost', sans-serif;
+    color: #222;
+}
+
+.nav2 li a:hover {
+    color: #E01A2B !important;
+}
+
+.nav-sp,
+.nav-sp1,
+.nav-sp2,
+.nav-sp3,
+.nav-sp4,
+.nav-sp5 {
+    font-size: 10px;
+    font-family: 'Jost', sans-serif;
+    background-color: #199588;
+    padding: 2px 6px;
+}
+
+.nav-sp1 {
+    background-color: #E62A65;
+}
+
+.nav-sp2 {
+    color: #199588;
+    background-color: #d9faed70;
+}
+
+.nav-sp3,
+.nav-sp5 {
+    color: #E62A65;
+    background-color: #f2c5e080;
+}
+
+.nav-sp4 {
+    color: #FC5934;
+    background-color: #fbbf868a;
+}
+
+.n-icon li i {
+    font-size: 22px;
+    font-family: 'Jost', sans-serif;
+}
+
+.n-icon li p {
+    font-size: 14px;
+    font-family: 'Jost', sans-serif;
+    color: #222;
+}
+
+.n-icon li i:hover {
+    color: #E01A2B !important;
+}
+
+.drop1,
+.drop2,
+.drop5,
+.drop22 {
+    max-width: 1125px;
+    width: 1125px;
+    box-shadow: 0px 0px 5px #c8c8c8c9 !important;
+    position: absolute !important;
+    left: -340px !important;
+    top: 46px !important;
+}
+
+.drop1 {
+    left: -247px !important;
+}
+
+.drop22 {
+    left: -691px !important;
+    width: 1132px;
+    max-width: 1132px;
+}
+
+.sec1-100 {
+    float: left;
+}
+
+.dr1 h3,
+.sec1 h3 {
+    font-size: 17px;
+    color: #222;
+    font-family: 'Jost', sans-serif;
+}
+
+.dr1 ul li a,
+.sec1 ul li a {
+    font-size: 16px;
+    color: #7f8081;
+    font-family: 'Jost', sans-serif;
+}
+
+.img111 {
+    width: 100%;
+    height: 283px;
+    background-image: url(../img/s1.webp);
+}
+
+.img111 h2 {
+    font-size: 22px;
+    font-family: 'Jost', sans-serif;
+    line-height: 33px;
+}
+
+.img111 h4 {
+    font-size: 16px;
+    font-family: 'jost', sans-serif;
+    color: #1A202C;
+}
+
+.sec1,
+.sec2,
+.sec1-100 {
+    width: 50%;
+}
+
+.sec1 {
+    float: left;
+}
+
+.sec2 {
+    float: right;
+    background-color: #f6f6f6;
+}
+
+.sec2 h3,
+.sec1-100 h3 {
+    font-family: 'Jost', sans-serif;
+    color: #222;
+    font-size: 20px;
+}
+
+.cell1 {
+    width: 100%;
+    height: 105px;
+}
+
+.cell1 img {
+    width: 80px;
+    height: 96px;
+}
+
+.sec2-1 {
+    width: 100%;
+}
+
+.sec2-1 h4 {
+    width: 54%;
+    font-family: 'Jost', sans-serif;
+    color: #222;
+    font-size: 14px;
+    margin-top: -81px;
+    margin-left: 90px;
+}
+
+.product-price,
+.product {
+    font-family: 'Jost', sans-serif;
+    font-size: 17px;
+    margin-left: 90px;
+}
+
+.product {
+    margin-left: 0px !important;
+    margin-right: 177px;
+}
+
+.old-price {
+    text-decoration: line-through !important;
+    color: #939191 !important;
+}
+
+.new-price {
+    text-decoration: none !important;
+    color: #E01A2B;
+}
+
+
+.drop4 {
+    max-width: 250px;
+    width: 250px;
+    box-shadow: 0px 0px 5px #c8c8c8c9 !important;
+    position: absolute !important;
+    left: -70px !important;
+    top: 46px !important;
+}
+
+.drop4 li a {
+    font-size: 16px;
+    font-family: 'Jost', sans-serif;
+    color: #7e7a7a;
+}
+
+.drop5 {
+    width: 1130px !important;
+    max-width: 1130px !important;
+    left: -520px !important;
+}
+
+.drop5 li a {
+    font-size: 18px;
+    font-family: 'Jost', sans-serif;
+    background-color: #fff !important;
+}
+
+.drop5 span {
+    color: #b7b5b5bb;
+}
+
+.lf {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+    background-color: #000;
+    color: #fff;
+    width: 31px;
+    height: 30px;
+    padding: 8px;
+}
+
+.cr1:hover .lf,
+.cr2:hover .lf {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+.stars li i {
+    color: #ffab00;
+}
+
+.fhf1 {
+    width: 261px;
+    float: left;
+}
+
+.fhf h4,
+.fhf1 h4 {
+    font-size: 15px;
+    font-family: 'Jost', sans-serif;
+}
+
+.fhf h5,
+.fhf1 h5 {
+    margin-right: 0px;
+    margin-left: 0px !important;
+}
+
+.red,
+.red1 {
+    width: 30px;
+    height: 15px;
+    background-color: #E01A2B;
+    position: absolute;
+    left: 33px;
+    top: 65px;
+}
+
+.red1 {
+    top: 65px;
+    left: 308px;
+}
+
+.red0,
+.red10 {
+    width: 35px;
+    height: 18px;
+    background-color: #E01A2B;
+    position: absolute;
+    left: 21px;
+    top: 5px;
+}
+
+.red10 {
+    left: 306px;
+}
+
+
+.red0 h6,
+.red10 h6 {
+    margin-top: 3px !important;
+}
+
+.red h6,
+.red1 h6,
+.red0 h6,
+.red10 h6 {
+    font-size: 10px;
+    margin-top: 2px;
+    font-family: 'Jost', sans-serif;
+    color: #fff;
+}
+
+
+
+.hover-img {
+    position: relative !important;
+}
+
+.hv2 {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0s ease;
+}
+
+.hover-img:hover .hv2 {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.hv3,
+.hv4 {
+    position: absolute;
+    top: 18px;
+    right: 0px;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.hover-img:hover .hv3,
+.hover-img:hover .hv4 {
+    right: 20px;
+    opacity: 1;
+    visibility: visible;
+    transition: all 1s ease;
+}
+
+.hv3 li i,
+.hv4 li i {
+    font-size: 16px;
+    padding: 4px 7px
+}
+
+.hv4 li i {
+    font-size: 16px;
+}
+
+
+.hv3 li:hover i,
+.hv4 li:hover i {
+    color: #fff !important;
+    background-color: #E01A2B !important;
+    transition: all 0.2ms ease;
+}
+
+.rrooww {
+    width: 100%;
+    margin-left: 0px;
+}
+
+.rrooww img {
+    border: 2px solid #d9d6d6 !important;
+}
+
+.rrooww img:hover {
+    border: 2px solid #E01A2B !important;
+    transition: all 0.2s ease;
+}
+
+.rrooww h3 {
+    font-size: 15px;
+    font-family: 'Jost', sans-serif;
+    color: #666666 !important;
+}
+
+.rrooww h3:hover {
+    color: #E01A2B !important;
+}
+
+.bg-sec {
+    margin-top: 115px;
+}
+
+
+.car1,
+.car2 {
+    background-image: url(../img/bg2.webp);
+    background-size: cover;
+    height: 472px;
+    width: 100%;
+}
+
+.car2 {
+    background: url(../img/bg1.webp);
+    background-size: cover;
+}
+
+.bg-sec h4 {
+    font-size: 18px;
+    color: #222;
+    font-family: 'Jost';
+}
+
+.nn2 {
+    width: 39% !important;
+}
+
+.bg-sec h2,
+.nn2 {
+    width: 40%;
+    font-size: 42px;
+    color: #222;
+    font-family: 'Jost';
+}
+
+.bg-sec p {
+    width: 44%;
+    font-size: 16px;
+    color: #666;
+    font-family: 'Jost';
+}
+
+.bg-sec a {
+    width: 11%;
+    font-size: 14px;
+    font-family: 'Jost';
+    background-color: #E01A2B;
+    padding: 9px;
+}
+
+.bg-sec a:hover {
+    background-color: #000;
+    transition: all 0.4s ease;
+}
+
+.sec00 h2,
+.ft-h {
+    font-size: 32px;
+    font-family: 'Jost';
+    color: #222;
+}
+
+.ft-h {
+    margin-top: 80px;
+}
+
+.zz1 {
+    width: 165px;
+    margin-left: 20px;
+}
+
+.zoom {
+    overflow: hidden;
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+}
+
+.zoom img {
+    width: 100%;
+    height: 165px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.zoom img:hover {
+    transform: scale(1.2);
+}
+
+
+.zz1 h3 {
+    font-size: 18px;
+    color: #222;
+}
+
+.zz1 h4 {
+    font-size: 16px;
+    color: #666;
+}
+
+.line {
+    border-bottom: 2px solid #7e7a7a;
+}
+
+.secb-1 h4 {
+    font-size: 14px;
+    color: #222;
+}
+
+.imagee {
+    width: 85%;
+}
+
+.secb-1 h2 {
+    font-size: 31px;
+    color: #222;
+}
+
+.secb-1 p {
+    font-size: 16px;
+    color: #666;
+}
+
+.secb-1 a {
+    font-size: 16px;
+    background-color: #000;
+    padding: 9px 25px;
+}
+
+.secb-1 a:hover {
+    background-color: #E01A2B;
+    transition: all 0.4s ease;
+}
+
+.zoo1 {
+    overflow: hidden;
+    width: 546px;
+    height: 646px;
+}
+
+.zoo2 {
+    overflow: hidden;
+    width: 465px;
+}
+
+.zoo1 img,
+.zoo2 img {
+    width: 100% !important;
+    height: 646px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.zoo2 img {
+    height: 399px !important;
+}
+
+.zoo1 img:hover,
+.zoo2 img:hover {
+    transform: scale(1.2);
+}
+
+.mark i {
+    color: #222;
+    font-size: 20px;
+}
+
+.mark p {
+    color: #666666;
+    font-size: 20px;
+    font-family: 'Jost', sans-serif;
+}
+
+.ppn {
+    background-color: #edf2f9;
+}
+
+.quote {
+    width: 55px;
+    height: 55px;
+}
+
+
+.ppn p {
+    width: 85%;
+    font-size: 25px;
+    font-family: 'Jost';
+}
+
+.ppn h3 {
+    color: #666;
+    font-size: 16px;
+    font-family: 'Jost';
+}
+
+.s2 h2 {
+    font-size: 18px;
+    color: #222;
+    font-family: 'Jost';
+}
+
+.s2 h3 {
+    font-size: 16px;
+    color: #666;
+    font-family: 'Jost';
+}
+
+.s2 i {
+    float: left;
+    font-size: 40px;
+}
+
+.zzoom img {
+    width: 100%;
+}
+
+.zzoom {
+    margin-bottom: 2;
+}
+
+.s2 i:hover {
+    color: #E01A2B;
+}
+
+.mag {
+    margin-top: 95px;
+}
+
+.ma1 {
+    margin-top: 90px;
+}
+
+.zzoom {
+    position: relative;
+    overflow: hidden;
+    height: 248px;
+}
+
+.zzoom img {
+    height: 248px;
+    object-fit: cover;
+    display: block;
+    transition: all 0.4s ease;
+
+}
+
+.zzoom img:hover {
+    transform: scale(1.2);
+}
+
+.zzoom2 {
+    position: absolute;
+    left: 10px;
+    top: 31px;
+    width: 195px;
+}
+
+.zzoom h3 {
+    font-size: 17px;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.zzoom h4 {
+    font-size: 16px !important;
+    font-size: 16px;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.zzoom h4 span {
+    color: #E01A2B !important;
+    font-size: 21px !important;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.zzoom h2 {
+    font-size: 25px;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.zzoom a,
+.coll4 a {
+    color: #222;
+    text-decoration: underline !important;
+    font-size: 15px;
+    font-family: 'Jost', sans-serif;
+}
+
+.coll4 a {
+    color: #E01A2B !important;
+}
+
+.zzoom a:hover {
+    color: #E01A2B !important;
+}
+
+.head2 {
+    background: url(../img/download2.webp);
+    background-size: cover;
+    height: 550px;
+    margin-top: 125px !important;
+}
+
+.mmss {
+    margin-top: 122px;
+}
+
+.marg {
+    margin-top: 75px;
+}
+
+.zimg {
+    height: 262px;
+    overflow: hidden;
+}
+
+.zimg img {
+    width: 100%;
+    height: 262px;
+    object-fit: cover;
+    transition: all 0.4s ease;
+
+}
+
+.zimg img:hover {
+    transform: scale(1.2);
+}
+
+.coll4 h3 {
+    font-size: 15px;
+    color: #E01A2B;
+    font-family: 'Jost', sans-serif;
+}
+
+.coll4 h2 {
+    font-size: 20px;
+    color: #222;
+    font-family: 'Jost', sans-serif;
+}
+
+.coll4 p {
+    font-size: 16px;
+    color: #666666;
+    font-family: 'Jost', sans-serif;
+}
+
+.mtt {
+    margin-top: 120px;
+}
+
+.mtt h2 {
+    font-size: 34px;
+    color: #fff;
+    font-family: 'Jost', sans-serif;
+}
+
+.mtt p {
+    color: #b1b1b1;
+    font-family: 'Jost', sans-serif;
+    font-size: 16px;
+}
+
+.coll6 form {
+    margin-top: 65px;
+}
+
+.coll6 input {
+    width: 75%;
+    padding: 12px;
+}
+
+.coll6 button {
+    width: 24% !important;
+    height: 48px !important;
+    background-color: #E01A2B !important;
+    color: #fff !important;
+    font-size: 15px !important;
+    font-weight: bold !important;
+    padding: 12px !important;
+}
+
+.colll h3 {
+    font-size: 18px;
+    color: #222;
+    font-family: 'Jost', sans-serif;
+}
+
+.colll p {
+    width: 83%;
+    font-size: 16px;
+    color: #666;
+    font-family: 'Jost', sans-serif;
+    text-align: justify;
+}
+
+.colll h4 {
+    color: #666;
+    font-family: 'Jost', sans-serif;
+    font-size: 15px;
+}
+
+.aa1 {
+    margin-right: 12px;
+}
+
+.colll img {
+    width: 25%;
+}
+
+.colll ul li a {
+    color: #666;
+    font-family: 'Jost', sans-serif;
+}
+
+.colll ul li a:hover,
+.colll h4:hover,
+.colll span i {
+    color: #E01A2B;
+}
+
+.iconss a {
+    background-color: #f3f3f3;
+    transition: all 0.5s ease;
+}
+
+.iconss a:hover {
+    background-color: #E01A2B;
+}
+
+.iconss a:hover i {
+    color: #ffff;
+}
+
+.iconss a i {
+    color: #222222;
+    font-size: 17px;
+    transition: all 0.5s ease;
+}
+
+.para {
+    font-size: 14px !important;
+}
+
+.bgg1 {
+    width: 100%;
+    height: 170px;
+    background: url(../img/bg3.webp) no-repeat;
+    background-size: cover;
+}
+
+.bgg1 h2,
+.hdi {
+    color: #222;
+    font-family: 'Jost', sans-serif;
+    font-size: 34px;
+}
+
+.bgg1 ul li a {
+    color: #222;
+    font-family: 'Jost';
+    font-size: 16px;
+}
+
+.bgg1 span {
+    color: #222;
+    font-family: 'Jost';
+    font-size: 16px;
+}
+
+.hdi {
+    font-size: 20px !important
+}
+
+.check input {
+    width: 17px;
+    height: 17px;
+    color: #cac9c9;
+    float: left;
+    margin-top: 3px;
+}
+
+.check li a,
+.stars li a {
+    font-size: 17px !important;
+    color: #666 !important;
+    font-family: 'Jost', sans-serif !important;
+}
+
+.check li a:hover {
+    color: #E01A2B !important;
+    text-decoration: underline !important;
+}
+
+.color {
+    width: 32px;
+    height: 32px;
+    background-color: #000;
+    transition: all 0.4s ease;
+}
+
+.color:nth-child(2) {
+    background-color: #0000ff;
+}
+
+.color:nth-child(3) {
+    background-color: #808080;
+}
+
+.color:nth-child(4) {
+    background-color: #008000;
+}
+
+.color:nth-child(5) {
+    background-color: #90ee90;
+}
+
+.color:nth-child(6) {
+    background-color: #4d0e32;
+}
+
+.color:nth-child(7) {
+    background-color: #E01A2B;
+}
+
+.color:nth-child(8) {
+    background-color: #af734a;
+}
+
+.acc {
+    color: #666;
+    transition: all 0.4s ease;
+}
+
+.acc:hover {
+    background-color: #000;
+    color: #fff !important;
+    text-decoration: underline !important;
+}
+
+.stars li i {
+    color: #ffab00;
+}
+
+.col4 {
+    width: 25%;
+    float: left;
+}
+
+.col8 {
+    width: 75%;
+    float: right;
+}
+
+.dr1 ul li,
+.sec1 ul li {
+    margin-left: 0px !important;
+}

@@ -1,0 +1,1559 @@
+@media screen and (max-width:768px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .sec1 h3 {
+        text-align: start !important;
+    }
+
+    .logo {
+        width: 15%;
+    }
+
+    .drop1,
+    .drop2,
+    .drop3,
+    .drop5,
+    .drop22 {
+        max-width: 740px !important;
+        width: 740px !important;
+        left: 0px !important;
+    }
+
+    .zz1 {
+        margin-left: 35px;
+    }
+
+    .zz1 h4 {
+        margin-bottom: 40px;
+    }
+
+    .red10 {
+        left: 167px;
+    }
+
+    .zoo2 {
+        width: 360px;
+    }
+
+    .s2 i {
+        font-size: 26px;
+    }
+
+    .s2 h2 {
+        font-size: 14px !important;
+    }
+
+    .s2 h3 {
+        width: 68%;
+        font-size: 12px;
+    }
+
+    .head2 {
+        height: 325px;
+    }
+
+    .mmss {
+        margin-top: 65px !important;
+    }
+
+    .marg img {
+        width: 100%;
+    }
+
+    .zimg {
+        height: 210px !important;
+    }
+
+    .coll4 h2 {
+        font-size: 14px;
+    }
+
+    .coll4 p {
+        font-size: 13px;
+    }
+
+    .coll4 h3 {
+        font-size: 12px;
+    }
+
+    .mtt p {
+        font-size: 12px;
+    }
+
+    .mtt h2 {
+        font-size: 23px;
+    }
+
+    .coll6 input {
+        width: 74%;
+        padding: 9px;
+    }
+
+    .coll6 form {
+        margin-top: 53px;
+    }
+
+    .coll6 button {
+        height: 42px !important;
+        font-size: 12px !important;
+        float: right;
+    }
+
+    .iconss a i {
+        font-size: 13px;
+    }
+
+    .iconss a {
+        padding: 5px 8px !important;
+    }
+
+    .colll h3 {
+        margin-top: 10px;
+    }
+
+    .colll img {
+        width: 17%;
+    }
+
+    .red10 {
+        left: 200px;
+    }
+
+    .colll h3,
+    .img111 {
+        width: 80% !important;
+    }
+
+
+    .sec2-1 h4,
+    .fhf h4 {
+        font-size: 11px;
+    }
+
+    .sec2-1 h5 {
+        font-size: 14px;
+    }
+
+    .product h5 {
+        font-size: 16px;
+    }
+
+    .red1 {
+        left: 218px !important;
+    }
+
+    .drop4 {
+        left: 0px !important;
+    }
+
+    .bg-sec {
+        margin-top: 55px;
+    }
+
+    .car1,
+    .car2 {
+        height: 305px;
+    }
+
+    .bg-sec h4 {
+        font-size: 10px !important;
+    }
+
+    .bg-sec h2,
+    .nn2 {
+        font-size: 30px;
+    }
+
+    .bg-sec p {
+        width: 44%;
+        font-size: 10px;
+    }
+
+    .bg-sec a {
+        width: 11%;
+        font-size: 10px;
+        padding: 5px;
+    }
+
+    .nav2 {
+        background-color: #fff;
+        z-index: 1000;
+        position: absolute;
+        width: 100%;
+        top: 84px;
+        left: 0px;
+        height: 1500px;
+    }
+
+    .nav2 li {
+        margin-left: 15px !important;
+    }
+
+    .n-icon {
+        position: absolute;
+        top: 438px;
+    }
+
+    .stars li i {
+        font-size: 13px;
+    }
+
+    .stars li {
+        margin-left: 0px !important;
+    }
+}
+
+@media screen and (max-width:640px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .sec1 h3 {
+        text-align: start !important;
+    }
+
+    .logo {
+        width: 20%;
+    }
+
+    .drop1,
+    .drop2,
+    .drop3,
+    .drop5,
+    .drop22 {
+        max-width: 612px !important;
+        width: 612px !important;
+        left: -7px !important;
+    }
+
+    .img111 {
+        width: 95% !important;
+    }
+
+    .sec2-1 h4,
+    .fhf h4 {
+        font-size: 16px;
+    }
+
+    .sec2-1 h4 {
+        width: 68%;
+    }
+
+    .sec2-1 h5 {
+        font-size: 14px;
+    }
+
+    .product h5 {
+        font-size: 16px;
+    }
+
+    .red1 {
+        left: 184px !important;
+    }
+
+    .drop4 {
+        left: 0px !important;
+    }
+
+    .sec1 {
+        width: 40% !important;
+    }
+
+    .sec2 {
+        width: 60% !important;
+        padding: 12px !important;
+    }
+
+    .stars li i {
+        font-size: 13px !important;
+    }
+
+    .product-price,
+    .product {
+        font-size: 15px;
+    }
+
+    .secb-1 {
+        margin-left: 20px;
+    }
+
+    .zoo2 {
+        margin-left: 20px;
+    }
+
+    .red1 h6,
+    .red h6 {
+        font-size: 8px !important;
+    }
+
+    .red1 {
+        width: 27px !important;
+        height: 13px !important;
+        left: 333px !important;
+    }
+
+    .red {
+        width: 27px !important;
+        height: 13px !important;
+    }
+
+    .red10 {
+        left: 276px;
+        z-index: 1000;
+    }
+
+
+    .zoo2 {
+        width: 360px;
+    }
+
+    .s2 i {
+        font-size: 26px;
+    }
+
+    .s2 h2 {
+        font-size: 20px !important;
+    }
+
+    .s2 h3 {
+        width: 75%;
+        font-size: 15px;
+        margin-bottom: 14px !important;
+    }
+
+    .head2 {
+        height: 258px;
+    }
+
+    .mmss {
+        margin-top: 65px !important;
+    }
+
+    .marg img {
+        width: 100%;
+    }
+
+    .sec00 h2 {
+        font-size: 25px;
+    }
+
+    .zimg {
+        height: 209px !important;
+    }
+
+    .ppn p {
+        width: 100%;
+        font-size: 23px;
+    }
+
+    .coll4 h2 {
+        font-size: 14px;
+    }
+
+    .coll4 p {
+        font-size: 12px;
+    }
+
+    .coll4 h3 {
+        font-size: 12px;
+    }
+
+    .mtt p {
+        font-size: 10px;
+    }
+
+    .mtt h2 {
+        font-size: 17px;
+    }
+
+    .coll6 input {
+        width: 74% !important;
+        padding: 7px !important;
+        font-size: 10px;
+    }
+
+    .coll6 form {
+        margin-top: 53px;
+    }
+
+    .coll6 button {
+        height: 29px !important;
+        font-size: 9px !important;
+        float: right;
+        width: 25% !important;
+        padding-top: 7px !important;
+    }
+
+    .iconss a i {
+        font-size: 13px;
+    }
+
+    .iconss a {
+        padding: 5px 8px !important;
+    }
+
+    .colll h3 {
+        margin-top: 10px;
+    }
+
+    .sec1-100 {
+        width: 35% !important;
+    }
+
+    .bg-sec {
+        margin-top: 48px;
+    }
+
+
+    .car1,
+    .car2 {
+        height: 255px;
+    }
+
+    .bg-sec h4 {
+        font-size: 10px !important;
+    }
+
+
+    .bg-sec h2,
+    .nn2 {
+        font-size: 19px;
+    }
+
+    .bg-sec p {
+        width: 48%;
+        font-size: 10px;
+    }
+
+    .bg-sec a {
+        width: 15%;
+        font-size: 10px;
+
+    }
+
+    .nav2 {
+        background-color: #fff;
+        z-index: 1000;
+        position: absolute;
+        width: 100%;
+        top: 84px;
+        left: 0px;
+        height: 1500px !important;
+    }
+
+    .nav2 li {
+        margin-left: 22px !important;
+    }
+
+    .n-icon {
+        position: absolute;
+        top: 477px;
+        left: 55px;
+    }
+
+    .stars li {
+        margin-left: 0px !important;
+    }
+
+}
+
+@media screen and (max-width:480px) {
+
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .sec1 h3 {
+        text-align: start !important;
+    }
+
+    .logo {
+        width: 23%;
+        margin-left: 15px;
+    }
+
+    .secb-1 {
+        margin-left: 20px;
+    }
+
+    .zoo2 {
+        margin-left: 20px;
+    }
+
+    .drop1,
+    .drop2,
+    .drop3,
+    .drop5,
+    .drop22 {
+        max-width: 450px !important;
+        width: 450px !important;
+        left: -2px !important;
+    }
+
+    .img111 {
+        width: 60% !important;
+        margin-top: 35px;
+    }
+
+    .sec2-1 h4 {
+        font-size: 11px;
+    }
+
+    .sec2-1 h5 {
+        font-size: 14px;
+    }
+
+    .secb-1 h4 {
+        margin-top: 50px;
+    }
+
+    .product h5 {
+        font-size: 16px;
+    }
+
+    .red1 {
+        left: 261px !important;
+        top: 102px;
+    }
+
+    .drop4 {
+        left: 0px !important;
+    }
+
+    .sec1 {
+        width: 40% !important;
+    }
+
+    .sec2 {
+        width: 60% !important;
+        padding: 12px !important;
+    }
+
+    .stars li i {
+        font-size: 15px !important;
+    }
+
+    .product-price,
+    .product {
+        font-size: 15px;
+    }
+
+    .product-price {
+        margin-bottom: 30px !important;
+    }
+
+    .red1 h6,
+    .red h6 {
+        font-size: 8px !important;
+    }
+
+    .red1 {
+        width: 22px !important;
+        height: 12px !important;
+        left: 260px !important;
+    }
+
+    .red {
+        width: 22px !important;
+        height: 12px !important;
+        top: 103px;
+    }
+
+    .red10 {
+        left: 245px;
+        z-index: 1000;
+    }
+
+
+    .zoo2 {
+        width: 360px;
+    }
+
+    .s2 i {
+        font-size: 26px;
+    }
+
+    .s2 h2 {
+        font-size: 15px !important;
+    }
+
+    .s2 h3 {
+        width: 75%;
+        font-size: 15px;
+    }
+
+    .ppn p {
+        font-size: 19px;
+    }
+
+    .zzoom h2 {
+        font-size: 22px;
+    }
+
+    .zzoom {
+        margin-bottom: 25px !important;
+    }
+
+    .s2 {
+        margin-bottom: 15px;
+    }
+
+    .head2 {
+        height: 228px;
+    }
+
+    .mmss {
+        margin-top: 65px !important;
+    }
+
+    .marg img {
+        width: 100%;
+    }
+
+    .zimg {
+        height: 210px !important;
+        margin-top: 20px;
+    }
+
+    .coll4 h2 {
+        font-size: 14px;
+    }
+
+    .coll4 p {
+        font-size: 13px;
+    }
+
+    .coll4 h3 {
+        font-size: 12px;
+    }
+
+    .mtt p {
+        font-size: 10px;
+    }
+
+    .mtt h2 {
+        font-size: 14px;
+    }
+
+    .coll6 input {
+        width: 72%;
+        padding: 6px;
+        font-size: 11px;
+    }
+
+    .coll6 form {
+        margin-top: 53px;
+    }
+
+    .coll6 button {
+        height: 30.5px !important;
+        font-size: 7px !important;
+        float: right;
+        width: 26% !important;
+        padding-top: 8px !important;
+    }
+
+    .iconss a i {
+        font-size: 13px;
+    }
+
+    .iconss a {
+        padding: 5px 8px !important;
+    }
+
+    .colll h3 {
+        margin-top: 25px !important;
+    }
+
+    .colll img {
+        width: 18%;
+    }
+
+    .sec1-100 {
+        width: 35% !important;
+    }
+
+    .sec00 h2 {
+        font-size: 22px;
+    }
+
+    .nav2 li a {
+        margin-bottom: 35px;
+    }
+
+    .n-icon li i {
+        font-size: 20px;
+    }
+
+    .n-icon {
+        margin-left: 16px;
+    }
+
+    .dr1 h3 {
+        margin-top: 35px;
+    }
+
+    .sec2-1 h4 {
+        font-size: 11px;
+    }
+
+    .fhf h4 {
+        font-size: 14px;
+    }
+
+    .sec2-1 h4 {
+        width: 63%;
+    }
+
+    .sec1 h3 {
+        margin-top: 23px;
+    }
+
+    .sec2 h3 {
+        margin-top: 40px;
+    }
+
+    .cr1 {
+        margin-top: 10px;
+    }
+
+    .red1 h6,
+    .red h6 {
+        font-size: 7px;
+    }
+
+    .bg-sec {
+        margin-top: 48px;
+    }
+
+    .car1,
+    .car2 {
+        height: 191px;
+    }
+
+    .bg-sec h4 {
+        font-size: 7px !important;
+    }
+
+
+    .bg-sec h2 {
+        font-size: 14px !important;
+        margin-top: 8px !important;
+    }
+
+    .nn2 {
+        font-size: 18px !important;
+        margin-top: 6px !important;
+    }
+
+    .bg-sec p {
+        width: 50%;
+        font-size: 8px;
+    }
+
+    .bg-sec a {
+        width: 13% !important;
+        font-size: 8px !important;
+        padding: 4px !important;
+    }
+
+    .nav2 {
+        background-color: #fff;
+        z-index: 1000;
+        position: absolute;
+        width: 100%;
+        top: 84px;
+        left: 0px;
+        height: 1500px;
+    }
+
+    .nav2 li {
+        margin-left: 17px !important;
+    }
+
+    .stars li {
+        margin-left: 0px !important;
+    }
+
+    .n-icon {
+        position: absolute;
+        top: 415px;
+        left: 0px;
+    }
+
+    .lf {
+        width: 34px;
+        height: 33px;
+    }
+
+    .zoom {
+        width: 150px;
+        height: 150px;
+    }
+
+    .zz1 {
+        width: 150px;
+        margin-left: 50px;
+        margin-bottom: 30px;
+    }
+
+    .new {
+        width: 26%;
+        margin: auto;
+    }
+
+    .new:nth-child(1) {
+        margin-bottom: 20px;
+    }
+
+    .new:nth-child(2) {
+        margin-bottom: 20px;
+    }
+
+    .new:nth-child(3) {
+        margin-bottom: 20px;
+    }
+
+    .new img {
+        margin-left: 0px !important;
+    }
+
+    .rrooww {
+        text-align: center;
+    }
+
+    .rrooww p {
+        margin-top: 15px !important;
+        margin-bottom: 30px !important;
+    }
+
+}
+
+@media screen and (max-width:360px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .sec1 h3 {
+        text-align: start !important;
+    }
+
+    .logo {
+        width: 28%;
+        margin-left: 15px;
+    }
+
+    .drop1,
+    .drop2,
+    .drop3,
+    .drop5,
+    .drop22 {
+        max-width: 340px !important;
+        width: 340px !important;
+        left: -7px !important;
+    }
+
+    .secb-1 {
+        margin-left: 0px !important;
+    }
+
+    .zoo2 {
+        margin-left: 0px !important;
+    }
+
+    .img111 {
+        width: 84% !important;
+        margin-top: 35px;
+    }
+
+    .sec2-1 h4,
+    .fhf h4 {
+        font-size: 11px;
+    }
+
+    .sec2-1 h5 {
+        font-size: 14px;
+    }
+
+    .product h5 {
+        font-size: 16px;
+    }
+
+    .drop4 {
+        left: 0px !important;
+    }
+
+    .sec1 {
+        width: 40% !important;
+    }
+
+    .sec2 {
+        width: 60% !important;
+        padding: 5px !important;
+    }
+
+    .stars li i {
+        font-size: 11px !important;
+    }
+
+    .product-price,
+    .product {
+        font-size: 12px;
+    }
+
+    .product {
+        margin-bottom: 20px !important;
+    }
+
+    .red1 h6,
+    .red h6 {
+        font-size: 8px !important;
+    }
+
+    .red1 {
+        width: 22px !important;
+        height: 12px !important;
+        left: 197px !important;
+    }
+
+    .red {
+        width: 22px !important;
+        height: 12px !important;
+    }
+
+    .red10 {
+        left: 187px;
+    }
+
+
+    .zoo2 {
+        width: 360px;
+    }
+
+    .s2 i {
+        font-size: 26px;
+    }
+
+    .s2 h2 {
+        font-size: 14px !important;
+    }
+
+    .s2 h3 {
+        width: 68%;
+        font-size: 12px;
+    }
+
+    .head2 {
+        height: 170px !important;
+        margin-top: 75px !important;
+    }
+
+    .mmss {
+        margin-top: 20px !important;
+    }
+
+    .marg img {
+        width: 100%;
+    }
+
+    .zimg {
+        height: 210px !important;
+    }
+
+    .coll4 h2 {
+        font-size: 14px;
+    }
+
+    .coll4 p {
+        font-size: 13px;
+    }
+
+    .coll4 h3 {
+        font-size: 12px;
+    }
+
+    .mtt p {
+        font-size: 12px;
+    }
+
+    .mtt h2 {
+        font-size: 15px;
+    }
+
+    .coll6 input {
+        width: 74% !important;
+        padding: 10px !important;
+        font-size: 10px;
+    }
+
+    .coll6 form {
+        margin-top: 10px;
+        margin-bottom: 35px;
+    }
+
+    .coll6 button {
+        height: 35.3px !important;
+        font-size: 10px !important;
+        float: right;
+        margin-top: 0px;
+        padding: 0px !important;
+    }
+
+    .iconss a i {
+        font-size: 13px;
+    }
+
+    .iconss a {
+        padding: 5px 8px !important;
+    }
+
+    .colll h3 {
+        margin-top: 10px;
+    }
+
+    .sec1-100 {
+        width: 35% !important;
+    }
+
+    .nav2 li a {
+        margin-bottom: 35px;
+    }
+
+    .n-icon li i {
+        font-size: 20px;
+    }
+
+    .n-icon {
+        margin-left: 16px;
+    }
+
+    .dr1 h3 {
+        margin-top: 35px;
+    }
+
+    .sec2-1 h4 {
+        font-size: 10px;
+    }
+
+    .fhf h4 {
+        font-size: 9.8px;
+    }
+
+    .sec1-100 h3 {
+        margin-top: 35px !important;
+    }
+
+    .sec1-100 {
+        padding: 0px !important;
+    }
+
+    .sec2-1 h4 {
+        width: 50%;
+    }
+
+    .sec1 h3 {
+        margin-top: 23px;
+    }
+
+    .sec2 h3 {
+        margin-top: 40px;
+    }
+
+    .cr1 {
+        margin-top: 10px;
+    }
+
+    .red1 h6,
+    .red h6 {
+        font-size: 7px;
+    }
+
+    .bg-sec {
+        margin-top: 22px !important;
+    }
+
+    .car1,
+    .car2 {
+        height: 145px;
+    }
+
+    .bg-sec h4 {
+        font-size: 6px !important;
+        margin-bottom: 0px !important;
+    }
+
+    .bg-sec h2 {
+        font-size: 10px !important;
+        margin-top: 9px !important;
+    }
+
+    .nn2 {
+        font-size: 10px !important;
+        margin-top: 0px !important;
+    }
+
+    .bg-sec p {
+        width: 50%;
+        font-size: 8px;
+        margin-bottom: 8px !important;
+    }
+
+    .bg-sec a {
+        width: 14% !important;
+        font-size: 6px !important;
+        padding: 4px !important;
+    }
+
+    .nav2 {
+        background-color: #fff;
+        z-index: 1000;
+        position: absolute;
+        width: 100%;
+        top: 84px;
+        left: 0px;
+        height: 1500px !important;
+    }
+
+    .nav2 li {
+        margin-left: 17px !important;
+    }
+
+    .stars li {
+        margin-left: 0px !important;
+    }
+
+    .n-icon {
+        position: absolute;
+        top: 415px;
+        left: 0px;
+    }
+
+    .lf {
+        width: 34px;
+        height: 33px;
+    }
+
+    .zz1 {
+        margin: auto;
+    }
+
+    .secb-1 h2 {
+        font-size: 25px;
+    }
+
+    .secb-1 a {
+        font-size: 13px;
+        padding: 8px 11px;
+    }
+
+    .zzoom {
+        height: 185px;
+        margin-bottom: 0px !important;
+    }
+
+    .zzoom img {
+        height: 160px;
+    }
+
+    .zzoom h3 {
+
+        font-size: 14px;
+    }
+
+    .zzoom h4 {
+        font-size: 15px;
+        margin-top: 10px !important;
+    }
+
+    .zzoom h4 span {
+        font-size: 17px;
+    }
+
+    .zzoom h2 {
+        font-size: 18px;
+        margin: 5px 0px !important;
+    }
+
+    .zzoom2 {
+        top: 17px;
+    }
+
+    .colll img {
+        width: 24%;
+    }
+
+}
+
+@media screen and (max-width:320px) {
+
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .sec1 h3 {
+        text-align: start !important;
+    }
+
+    .logo {
+        width: 32%;
+        margin-left: 15px;
+    }
+
+    .drop1,
+    .drop2,
+    .drop3,
+    .drop5,
+    .drop22 {
+        max-width: 300px !important;
+        width: 300px !important;
+        left: -4px !important;
+    }
+
+    .img111 {
+        width: 92% !important;
+        margin-top: 35px;
+    }
+
+    .sec2-1 h4 {
+        font-size: 11px;
+    }
+
+    .sec2-1 h5 {
+        font-size: 14px;
+    }
+
+    .product h5 {
+        font-size: 16px;
+    }
+
+    .red1 {
+        left: 184px !important;
+    }
+
+    .drop4 {
+        left: 0px !important;
+    }
+
+    .sec1 {
+        width: 40% !important;
+    }
+
+    .sec2 {
+        width: 60% !important;
+        padding: 5px !important;
+    }
+
+    .stars li i {
+        font-size: 11px !important;
+    }
+
+    .product-price,
+    .product {
+        font-size: 12px;
+    }
+
+    .product {
+        margin-bottom: 20px !important;
+    }
+
+    .red1 h6,
+    .red h6 {
+        font-size: 8px !important;
+    }
+
+    .red1 {
+        width: 22px !important;
+        height: 12px !important;
+        left: 175px !important;
+    }
+
+    .red {
+        width: 22px !important;
+        height: 12px !important;
+    }
+
+    .red10 {
+        left: 167px;
+    }
+
+
+    .zoo2 {
+        width: 320px;
+    }
+
+    .s2 i {
+        font-size: 26px;
+    }
+
+    .s2 h2 {
+        font-size: 14px !important;
+    }
+
+    .s2 h3 {
+        width: 68%;
+        font-size: 12px;
+    }
+
+    .head2 {
+        height: 150px;
+    }
+
+    .mmss {
+        margin-top: 65px !important;
+    }
+
+    .marg img {
+        width: 100%;
+    }
+
+    .zoom img {
+        width: 122px !important;
+        height: 122px;
+    }
+
+    .secb-1 {
+        margin-left: 0px !important;
+    }
+
+    .zoo2 {
+        margin-left: 0px !important;
+    }
+
+    .secb-1 h2 {
+        font-size: 19px;
+    }
+
+    .secb-1 p {
+        font-size: 14px;
+    }
+
+    .zimg {
+        height: 210px !important;
+    }
+
+    .coll4 h2 {
+        font-size: 14px;
+    }
+
+    .coll4 p {
+        font-size: 13px;
+    }
+
+    .coll4 h3 {
+        font-size: 12px;
+    }
+
+    .mtt p {
+        font-size: 11px;
+    }
+
+    .mtt h2 {
+        font-size: 18px !important;
+    }
+
+    .coll6 {
+        width: 100%;
+    }
+
+    .coll61 {
+        width: 100%;
+    }
+
+    .coll6 input {
+        width: 74% !important;
+        padding: 9px !important;
+        font-size: 9px;
+    }
+
+    .coll6 form {
+        margin: 15px 0px !important;
+    }
+
+    .coll6 button {
+        height: 31.5px !important;
+        font-size: 10px !important;
+        float: right;
+        margin-top: 0px !important;
+    }
+
+    .colll p {
+        font-size: 14px;
+        margin-bottom: 14px !important;
+    }
+
+    .llaa {
+        margin-right: 0px !important;
+    }
+
+    .rrooww img {
+        width: 100%;
+    }
+
+    .iconss a i {
+        font-size: 13px;
+    }
+
+    .iconss a {
+        padding: 5px 8px !important;
+    }
+
+    .colll h3 {
+        margin-top: 10px;
+    }
+
+
+    .sec1-100 {
+        width: 35% !important;
+    }
+
+    .nav2 li a {
+        margin-bottom: 35px;
+    }
+
+    .n-icon li i {
+        font-size: 20px;
+    }
+
+    .n-icon {
+        margin-left: 16px;
+    }
+
+    .dr1 h3 {
+        margin-top: 35px;
+    }
+
+    .sec2-1 h4 {
+        font-size: 10px;
+    }
+
+    .fhf h4 {
+        font-size: 9px !important;
+    }
+
+    .ft-h {
+        margin-top: 29px;
+        font-size: 26px !important;
+    }
+
+    .sec1-100 h3 {
+        margin-top: 43px !important;
+    }
+
+    .sec1-100 {
+        padding: 0px !important;
+    }
+
+    .sec2-1 h4 {
+        width: 50%;
+    }
+
+    .sec1 h3 {
+        margin-top: 23px;
+    }
+
+    .sec2 h3 {
+        margin-top: 40px;
+    }
+
+    .cr1 {
+        margin-top: 10px;
+    }
+
+    .red1 h6,
+    .red h6 {
+        font-size: 7px;
+    }
+
+    .bg-sec {
+        margin-top: 0px !important;
+    }
+
+
+    .car1,
+    .car2 {
+        height: 130px !important;
+    }
+
+    .bg-sec h4 {
+        font-size: 6px !important;
+        margin-top: 16px !important;
+    }
+
+
+    .bg-sec h2,
+    .nn2 {
+        font-size: 8px;
+    }
+
+    .bg-sec p {
+        width: 44%;
+        font-size: 6px;
+    }
+
+    .bg-sec a {
+        width: 14% !important;
+        font-size: 5px !important;
+        padding: 4px !important;
+    }
+
+    .nav2 {
+        background-color: #fff;
+        z-index: 1000;
+        position: absolute;
+        width: 100%;
+        top: 84px;
+        left: 0px;
+        height: 1500px !important;
+    }
+
+    .nav2 li {
+        margin-left: 15px !important;
+    }
+
+    .stars li {
+        margin-left: 0px !important;
+    }
+
+
+    .zzoom h2 {
+        font-size: 15px !important;
+        margin: 11px 0px !important;
+        width: 64%;
+    }
+
+    .zzoom h4 {
+        font-size: 14px !important;
+        margin-top: 0px !important;
+    }
+
+    .zzoom h4 span {
+        font-size: 17px !important;
+    }
+
+
+    .n-icon {
+        position: absolute;
+        top: 438px;
+    }
+
+    .sec00 h2 {
+        font-size: 17px;
+    }
+
+    .zzoom {
+        margin-bottom: -17px !important;
+    }
+
+}
